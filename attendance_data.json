@@ -1,0 +1,27 @@
+{
+  "1": {
+    "name": "Soumyadeep Mukherjee",
+    "total_attendance": 1,
+    "last_attendance": "2026-04-14 09:53:19"
+  },
+  "2": {
+    "name": "Sundar Pichai",
+    "total_attendance": 2,
+    "last_attendance": "2026-07-24 04:45:21"
+  },
+  "3": {
+    "name": "Elon Musk",
+    "total_attendance": 2,
+    "last_attendance": "2026-04-14 09:53:13"
+  },
+  "4": {
+    "name": "Sparsh Singh",
+    "total_attendance": 1,
+    "last_attendance": "2026-04-14 09:53:23"
+  },
+  "5": {
+    "name": "Tannistha Muhuri",
+    "total_attendance": 3,
+    "last_attendance": "2026-07-24 04:38:19"
+  }
+}
